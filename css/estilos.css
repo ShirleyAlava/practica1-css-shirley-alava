@@ -219,3 +219,22 @@ button:hover {
 button:active {
     background-color: #17324d;
 }
+
+#eventos {
+    background-color: hsl(35, 45%, 92%);
+    border-left-color: #e67e22;
+    text-align: center;
+}
+
+#eventos img {
+    width: 280px;
+    height: 190px;
+    margin: 15px;
+    border: 4px dotted #a0522d;
+    border-radius: 15px;
+}
+
+#eventos img:hover {
+    border-style: solid;
+    border-color: #e67e22;
+}
