@@ -15,6 +15,7 @@
             <a href="#nosotros">Nosotros</a>
             <a href="#servicios">Menú</a>
             <a href="#galeria">Galería</a>
+            <a href="#promociones">Promociones</a>
             <a href="#contacto">Contacto</a>
         </nav>
     </header>
@@ -34,14 +35,88 @@
 
         <section id="servicios">
             <h2>Nuestro menú</h2>
+            <p>Conoce nuestros productos y precios.</p>
+            <table>
+                <tr>
+                    <th>Producto</th>
+                    <th>Descripción</th>
+                    <th>Precio</th>
+                    <th>Disponibilidad</th>
+                </tr>
+                <tr>
+                    <td>Café americano</td>
+                    <td>Café negro</td>
+                    <td>$1.50</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Capuchino</td>
+                    <td>Café con leche</td>
+                    <td>$2.50</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Frappé</td>
+                    <td>Café frío con crema</td>
+                    <td>$3.50</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Pastel</td>
+                    <td>Pastel de chocolate</td>
+                    <td>$2.75</td>
+                    <td>Disponible</td>
+                </tr>
+            </table>
         </section>
 
         <section id="galeria">
             <h2>Nuestra galería</h2>
+            <div class="galeria">
+                <img src="imagenes/imagen1.jpg" alt="Café americano">
+                <img src="imagenes/imagen2.jpg" alt="Capuchino">
+                <img src="imagenes/imagen3.jpg" alt="Frappé">
+                <img src="imagenes/imagen4.jpg" alt="Muffin">
+                <img src="imagenes/imagen5.jpg" alt="Pastel">
+                <img src="imagenes/imagen6.jpg" alt="Croissant">
+            </div>
+        </section>
+
+        <section id="promociones">
+            <h2>Promociones</h2>
+            <p>Haz clic en la imagen para ver más.</p>
+            <div class="tarjeta">
+                <a href="https://es.wikipedia.org/wiki/Capuchino" target="_blank">
+                    <img src="imagenes/promo1.jpg" alt="2x1 en capuchinos">
+                </a>
+                <h3>2x1 en capuchinos</h3>
+            </div>
+            <div class="tarjeta">
+                <a href="https://es.wikipedia.org/wiki/Pastel_de_chocolate" target="_blank">
+                    <img src="imagenes/promo2.jpg" alt="Café con pastel">
+                </a>
+                <h3>Café + pastel a $4.00</h3>
+            </div>
         </section>
 
         <section id="contacto">
             <h2>Contáctanos</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" placeholder="Ingrese su correo">
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" placeholder="Ingrese su teléfono">
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="4" placeholder="Escriba su mensaje"></textarea>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </form>
         </section>
     </main>
 

@@ -113,3 +113,109 @@ footer a {
     color: white;
     margin: 10px;
 }
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #6f4e37;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #4b2e1e;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f5ede3;
+}
+
+.galeria {
+    text-align: center;
+}
+
+.galeria img {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+    border: 3px solid #cccccc;
+    border-radius: 10px;
+}
+
+.galeria img:hover {
+    opacity: 0.7;
+    border-color: #e67e22;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    color: #8b5a2b;
+    margin-top: 10px;
+}
+
+.tarjeta {
+    width: 320px;
+    margin: 20px auto;
+    padding: 15px;
+    text-align: center;
+    border-width: 2px;
+    border-style: dashed;
+    border-color: #8b5a2b;
+    border-radius: 12px;
+}
+
+.tarjeta img {
+    width: 280px;
+    height: 190px;
+    border: 3px solid #4b2e1e;
+    border-radius: 10px;
+}
+
+form {
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    background-color: #fffaf3;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #999999;
+    border-radius: 5px;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #3498db;
+    background-color: #eaf2f8;
+}
+
+button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #6f4e37;
+    color: white;
+}
+
+button:hover {
+    background-color: #e67e22;
+}
+
+button:active {
+    background-color: #17324d;
+}
