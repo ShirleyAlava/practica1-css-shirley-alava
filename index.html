@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Granito de Café</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <h1>Granito de Café</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Menú</a>
+            <a href="#galeria">Galería</a>
+            <a href="#promociones">Promociones</a>
+            <a href="#promociones">Promociones</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="nosotros">
+            <h2>Bienvenidos</h2>
+            <p>Somos una cafetería de <strong class="destacado">Santo Domingo</strong>.</p>
+            <p>Ven a disfrutar de un buen café.</p>
+            <ul>
+                <li>Café ecuatoriano</li>
+                <li>Postres caseros</li>
+                <li>Wifi gratis</li>
+            </ul>
+            <a href="https://es.wikipedia.org/wiki/Caf%C3%A9" target="_blank">Más información sobre el café</a>
+        </section>
+
+        <section id="servicios">
+            <h2>Nuestro menú</h2>
+            <p>Conoce nuestros productos y precios.</p>
+            <table>
+                <tr>
+                    <th>Producto</th>
+                    <th>Descripción</th>
+                    <th>Precio</th>
+                    <th>Disponibilidad</th>
+                </tr>
+                <tr>
+                    <td>Café americano</td>
+                    <td>Café negro</td>
+                    <td>$1.50</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Capuchino</td>
+                    <td>Café con leche</td>
+                    <td>$2.50</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Frappé</td>
+                    <td>Café frío con crema</td>
+                    <td>$3.50</td>
+                    <td>Disponible</td>
+                </tr>
+                <tr>
+                    <td>Pastel</td>
+                    <td>Pastel de chocolate</td>
+                    <td>$2.75</td>
+                    <td>Disponible</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="galeria">
+            <h2>Nuestra galería</h2>
+            <div class="galeria">
+                <img src="imagenes/imagen1.jpg" alt="Café americano">
+                <img src="imagenes/imagen2.jpg" alt="Capuchino">
+                <img src="imagenes/imagen3.jpg" alt="Frappé">
+                <img src="imagenes/imagen4.jpg" alt="Muffin">
+                <img src="imagenes/imagen5.jpg" alt="Pastel">
+                <img src="imagenes/imagen6.jpg" alt="Croissant">
+            </div>
+        </section>
+
+        <section id="promociones">
+            <h2>Promociones</h2>
+            <p>Haz clic en la imagen para ver más.</p>
+            <div class="tarjeta">
+                <a href="https://es.wikipedia.org/wiki/Capuchino" target="_blank">
+                    <img src="imagenes/promo1.jpg" alt="2x1 en capuchinos">
+                </a>
+                <h3>2x1 en capuchinos</h3>
+            </div>
+            <div class="tarjeta">
+                <a href="https://es.wikipedia.org/wiki/Pastel_de_chocolate" target="_blank">
+                    <img src="imagenes/promo2.jpg" alt="Café con pastel">
+                </a>
+                <h3>Café + pastel a $4.00</h3>
+            </div>
+        </section>
+
+                <section id="eventos">
+            <h2>Eventos y talleres</h2>
+            <p>Cada mes hacemos un taller de barista donde aprenderás a preparar un buen capuchino.</p>
+            <p>También hacemos catas de café para probar granos de diferentes provincias del Ecuador.</p>
+            <img src="imagenes/evento1.jpg" alt="Taller de barista">
+            <img src="imagenes/evento2.jpg" alt="Cata de café">
+            <p><a href="https://es.wikipedia.org/wiki/Barista" target="_blank">¿Qué hace un barista?</a></p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" placeholder="Ingrese su correo">
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" placeholder="Ingrese su teléfono">
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="4" placeholder="Escriba su mensaje"></textarea>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>@2026 Granito de Café</p>
+    </footer>
+
+</body>
+</html>
